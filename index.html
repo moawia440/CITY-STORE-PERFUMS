@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CITY STORE PERFUMS</title>
+    <link rel="icon" type="image/x-icon" href="assest/LOGO 1.png" />
+    <meta
+      name="description"
+      content="عطور مختارة بعناية… بصمة لا تُنسى. اطلب عبر واتساب بسهولة."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="bg-orbs" aria-hidden="true">
+      <span class="orb o1"></span>
+      <span class="orb o2"></span>
+      <span class="orb o3"></span>
+    </div>
+
+<header class="stbar">
+  <div class="stbar__wrap">
+
+    <!-- Brand -->
+    <a href="#top" class="stbar__brand">
+      <span class="stbar__logo">
+        <img class="logo" src="assest/LOGO 1.png" alt="">
+      </span>
+      <span class="stbar__name">CITY STORE PERFUMS</span>
+    </a>
+
+    <!-- Desktop Actions -->
+    <div class="stbar__actions">
+      <a href="#catalog" class="stbar__link">تصفح العطور</a>
+      <a href="#" id="ctaWhats" class="stbar__btn">اطلب واتساب</a>
+    </div>
+
+    <!-- Burger -->
+    <button class="stbar__burger" id="stBurger" aria-label="القائمة">
+      <span></span><span></span><span></span>
+    </button>
+
+  </div>
+
+  <!-- Mobile Menu -->
+  <nav class="stbar__mnav" id="stMnav" hidden>
+    <a href="#catalog">تصفح العطور</a>
+    <a href="#why">لماذا نحن</a>
+    <a href="#contact">تواصل</a>
+    <a href="#" id="ctaWhatsMobile" class="stbar__mcta">اطلب واتساب</a>
+  </nav>
+</header>
+
+
+
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="chip">مختارات فاخرة • ثبات وفوحان</p>
+            <h1>عطور مختارة… <span class="gold">بصمة لا تُنسى</span></h1>
+            <p class="hero__desc">
+              كتالوج أنيق يعرض أفضل العطور مع النوتات (خشبي/حمضي/شرقي…) وزر طلب
+              مباشر عبر واتساب.
+            </p>
+
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#catalog">ابدأ التصفح</a>
+              <a class="btn btn--ghost" href="#contact">تواصل سريع</a>
+            </div>
+
+            <div class="hero__badges" aria-label="مزايا">
+              <div class="badge"><span>✓</span> خامات مميزة</div>
+              <div class="badge"><span>✓</span> اختيار بعناية</div>
+              <div class="badge"><span>✓</span> طلب واتساب</div>
+            </div>
+          </div>
+
+          <div class="hero__visual" aria-label="عرض المنتج">
+            <div class="visual-card">
+              <!-- ✅ خليتها زي ما عندك -->
+              <img class="imge" src="assest/perfum.jpeg" alt="منتج" />
+              <div class="visual-card__glow" aria-hidden="true"></div>
+              <div class="visual-card__content">
+                <div class="visual-title">عطر النخبة</div>
+                <div class="visual-sub">لمسة ذهبية • أناقة سوداء</div>
+
+                <div class="visual-foot">
+                  <span class="note">خشبي</span>
+                  <span class="note">شرقي</span>
+                  <span class="note">حمضي</span>
+                </div>
+              </div>
+            </div>
+            <p class="hint">
+              *الصور هنا Placeholders — يمكن استبدالها بصور منتجات حقيقية
+              بسهولة.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="tools" id="catalog">
+        <div class="container tools__inner">
+          <div class="tools__title">
+            <h2>كتالوج العطور</h2>
+            <p>ابحث وفلتر، ثم افتح التفاصيل واطلب مباشرة عبر واتساب.</p>
+          </div>
+
+          <div class="tools__controls">
+            <div class="search">
+              <span class="search__icon" aria-hidden="true">⌕</span>
+              <input
+                id="searchInput"
+                type="search"
+                placeholder="ابحث باسم العطر…"
+                autocomplete="off"
+              />
+            </div>
+
+            <div class="filters" role="tablist" aria-label="فلترة العطور">
+              <button
+                class="pill is-active"
+                data-filter="all"
+                role="tab"
+                type="button"
+              >
+                الكل
+              </button>
+              <button class="pill" data-filter="woody" role="tab" type="button">
+                خشبي
+              </button>
+              <button
+                class="pill"
+                data-filter="citrus"
+                role="tab"
+                type="button"
+              >
+                حمضي
+              </button>
+              <button
+                class="pill"
+                data-filter="oriental"
+                role="tab"
+                type="button"
+              >
+                شرقي
+              </button>
+              <button
+                class="pill"
+                data-filter="floral"
+                role="tab"
+                type="button"
+              >
+                زهري
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="catalog">
+        <div class="container">
+          <div class="grid" id="productGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="why" id="why">
+        <div class="container">
+          <h2>لماذا CITY STORE PERFUMS؟</h2>
+          <div class="why__grid">
+            <div class="why-card">
+              <div class="why-ico">✦</div>
+              <h3>اختيار بعناية</h3>
+              <p>منتجات مختارة بروح الذوق… لا مجرد عرض عشوائي.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-ico">⚡</div>
+              <h3>طلب سريع</h3>
+              <p>زر واتساب مباشر برسالة جاهزة باسم العطر وسعره.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-ico">☑</div>
+              <h3>تجربة فاخرة</h3>
+              <p>واجهة أنيقة، تسلسل واضح، وموبايل ممتاز.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="container contact__grid">
+          <div class="contact__card">
+            <h2>تواصل معنا</h2>
+            <p>للطلب أو الاستفسار، تواصل عبر واتساب أو الهاتف.</p>
+
+            <div class="contact__row">
+              <div class="contact__item">
+                <span class="lbl">واتساب</span>
+                <a id="whatsappLink" href="#" class="val">واتساب</a>
+              </div>
+              <div class="contact__item">
+                <span class="lbl">الهاتف</span>
+                <a href="tel:+201012345678" class="val">+20 101 234 5678</a>
+              </div>
+            </div>
+
+            <div class="contact__row">
+              <div class="contact__item">
+                <span class="lbl">العنوان</span>
+                <span class="val">الإسكندرية – مصر</span>
+              </div>
+              <div class="contact__item">
+                <span class="lbl">ساعات العمل</span>
+                <span class="val">10 ص – 10 م</span>
+              </div>
+            </div>
+
+            <div class="contact__cta">
+              <a class="btn btn--primary" id="ctaWhatsFooter" href="#"
+                >اطلب عبر واتساب</a
+              >
+              <a class="btn btn--ghost" href="#top">العودة للأعلى</a>
+            </div>
+          </div>
+          <!-- Leaflet CSS -->
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
+
+<section class="map-section" id="map">
+  <h2 class="map-title">موقعنا على الخريطة</h2>
+
+  <div class="map-wrap">
+    <div id="leafletMap" class="leaflet-map"></div>
+  </div>
+</section>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="map.js"></script>
+                    
+          <!-- <div class="map-card" aria-label="خريطة">
+            <div class="map-placeholder">
+              <div class="map-pin" aria-hidden="true"></div>
+              <p>مكان الخريطة هنا (اختياري)</p>
+              <small>يمكن لاحقًا إدراج Google Maps iframe</small>
+            </div> -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <a class="float-wa" id="floatWa" href="#" aria-label="واتساب">
+      <span class="wa-ico" aria-hidden="true">✆</span>
+      <span class="wa-text">واتساب</span>
+    </a>
+
+    <div
+      class="modal"
+      id="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+    >
+      <div class="modal__backdrop" id="modalBackdrop"></div>
+      <div class="modal__panel" role="document">
+        <button
+          class="modal__close"
+          id="modalClose"
+          aria-label="إغلاق"
+          type="button"
+        >
+          ×
+        </button>
+
+        <div class="modal__body">
+          <div class="modal__media">
+            <!-- ✅ هنا التغيير: الصورة أصبحت img داخل HTML -->
+            <div class="prod-img">
+              <img
+                id="modalImg"
+                class="prod-img__photo"
+                src="assest/perfum.jpeg"
+                alt="صورة العطر"
+              />
+            </div>
+          </div>
+
+          <div class="modal__info">
+            <h3 id="modalName">—</h3>
+            <div class="modal__meta">
+              <span class="price" id="modalPrice">—</span>
+              <span class="family" id="modalFamily">—</span>
+            </div>
+
+            <div class="notes">
+              <div class="note-box">
+                <div class="note-title">نوتات عليا</div>
+                <div class="note-list" id="notesTop"></div>
+              </div>
+              <div class="note-box">
+                <div class="note-title">قلب العطر</div>
+                <div class="note-list" id="notesMid"></div>
+              </div>
+              <div class="note-box">
+                <div class="note-title">قاعدة العطر</div>
+                <div class="note-list" id="notesBase"></div>
+              </div>
+            </div>
+
+            <div class="ratings">
+              <div class="rate">
+                <span>الثبات</span>
+                <div class="bars" id="longevity"></div>
+              </div>
+              <div class="rate">
+                <span>الفوحان</span>
+                <div class="bars" id="sillage"></div>
+              </div>
+            </div>
+
+            <div class="modal__actions">
+              <a class="btn btn--primary" id="modalWhats" href="#"
+                >اطلب عبر واتساب</a
+              >
+              <button class="btn btn--ghost" id="modalCopy" type="button">
+                نسخ التفاصيل
+              </button>
+            </div>
+
+            <p class="small muted">
+              * الدفع والتوصيل يتمان عبر التواصل المباشر (واتساب/هاتف).
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <span>© <span id="year"></span> CITY STORE PERFUMS</span>
+        <span class="muted">تصميم بسيط • HTML/CSS/JS</span>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
